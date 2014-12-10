@@ -1,0 +1,22 @@
+Brainstorm lijst:
+- //Set: http://www.stratoflights.com/en/shop/profiset/
+- Ballon
+- Parachute
+- Payloadbox
+- Backup gps tracker
+- Helium
+- Temperatuursensor
+- Batterijen
+- Luchtdruksensor
+- NTX2 rf module
+- GPS module
+- (Zonnepaneel)
+- Camera (gopro?)
+- Beaglebone Black
+- Antenne TX
+- Antenne RX
+- Portofoon
+- Laptop
+- Audiokabel
+- Hoog punt 
+- Website live data (alla UCAN)
