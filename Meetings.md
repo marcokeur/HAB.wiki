@@ -1,1 +1,3 @@
-[[Meeting 9-12-2014]] Meeting 9-12-2014
+Op deze pagina is een overzicht en samenvatting te vinden van onze hack meetings.
+
+[[Meeting 9-12-2014]]
