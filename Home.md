@@ -4,6 +4,11 @@ The project consists out of two main parts
 - [[Balloon]]
 - [[Payload]]
 
+Some extra links, just to keep things organized:
+- [[Meetings]]
+- [[Epic list]]
+- [[Brainstorm list]]
+
 
 Brainstorm lijst:
 - //Set: http://www.stratoflights.com/en/shop/profiset/
