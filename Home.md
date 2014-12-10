@@ -28,7 +28,7 @@ Brainstorm lijst:
 - Hoog punt 
 - Website live data (alla UCAN)
 
-- Todolist:
+Todolist:
 - Kabanize aanmaken -> Timo
 - toevoegen github accounts -> Marco
 
