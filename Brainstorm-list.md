@@ -5,6 +5,7 @@ Brainstorm lijst:
 - Payloadbox
 - Backup gps tracker
 - Helium
+- Helium regulator
 - Temperatuursensor
 - Batterijen
 - Luchtdruksensor
