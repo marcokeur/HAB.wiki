@@ -7,8 +7,9 @@ Brainstorm lijst:
 - Helium
 - Helium regulator
 - Temperatuursensor
-- Batterijen
 - Luchtdruksensor
+- Luchtvochtigheid
+- Batterijen
 - NTX2 rf module
 - GPS module
 - (Zonnepaneel)
