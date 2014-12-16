@@ -1,5 +1,5 @@
 Epics:
-- Camera                     Henry, Emiel, Timo
+- [Camera](https://github.com/marcokeur/HAB/wiki/Camera)                     Henry, Emiel, Timo
 - Communicatie               Niels, Marco, Tom R
 - Sensoren                   Tom B, Niels, Ivan
 - Website                    Henry, Tom R, (Bastiaan)
