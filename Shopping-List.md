@@ -1,1 +1,28 @@
 - http://ciudadoscura.com/beaglebonecape/
+- Marco: http://www.stratoflights.com/en/shop/profiset/
+- Marco: NTX2 rf module
+
+Uitzoeken:
+- Bastiaan: temperatuursensor
+- Marco: Helium + helium regulator.
+- Batterijen + charger
+- Rx/tx antennes
+- sensoren
+- Bastiaan: domein (isflyinghigh.nl)
+- SD kaart (128 GB)
+
+Innovatiebudget 1 (Marco):
+- Marco: http://www.stratoflights.com/en/shop/profiset/
+- Marco: Helium + helium regulator.
+
+Innovatiebudget 2 (Emiel): 
+- Beagle Bone Cape
+- NTX2 rf module
+- Rx antenne
+- Tx antenne
+
+Innovatiebudget 3 (eerst sensoren uitzoeken!):
+- (sensoren)
+- batterijen + lader
+- (extra beagle bones)
+- SD kaart (128 GB)
