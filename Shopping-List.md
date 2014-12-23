@@ -1,12 +1,12 @@
-- http://ciudadoscura.com/beaglebonecape/
+- Emiel: http://ciudadoscura.com/beaglebonecape/
 - Marco: http://www.stratoflights.com/en/shop/profiset/
-- Marco: NTX2 rf module
+- Emiel: NTX2 rf module
 
 Uitzoeken:
 - Bastiaan: temperatuursensor
 - Marco: Helium + helium regulator.
 - Batterijen + charger
-- Rx/tx antennes
+- Emiel: Rx/tx antennes
 - sensoren
 - Bastiaan: domein (isflyinghigh.nl)
 - SD kaart (128 GB)
@@ -16,7 +16,7 @@ Innovatiebudget 1 (Marco):
 - Marco: Helium + helium regulator.
 
 Innovatiebudget 2 (Emiel): 
-- Beagle Bone Cape
+- Beagle Bone Cape (http://ciudadoscura.com/beaglebonecape/)
 - NTX2 rf module
 - Rx antenne
 - Tx antenne
