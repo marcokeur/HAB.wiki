@@ -16,6 +16,7 @@ Todolist:
 - toevoegen github accounts -> Marco
 
 Handy links:
-- http://balloonnews.wordpress.com/2013/09/15/4-web-sites-you-must-see-before-launching-your-first-weather-balloon/
+- [HAB - List of 'Must see web sites'] (http://balloonnews.wordpress.com/2013/09/15/4-web-sites-you-must-see-before-launching-your-first-weather-balloon/)
+- [HAB turorial] (https://www.sparkfun.com/tutorials/185)
 
 
