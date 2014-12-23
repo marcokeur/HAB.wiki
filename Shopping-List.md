@@ -21,7 +21,7 @@ Innovatiebudget 2 (Emiel):
 - Rx antenne
 - Tx antenne
 
-Innovatiebudget 3 (eerst sensoren uitzoeken!):
+Innovatiebudget 3 (Tom B, eerst sensoren uitzoeken!):
 - (sensoren)
 - batterijen + lader
 - (extra beagle bones)
