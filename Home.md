@@ -12,8 +12,7 @@ Some extra links, just to keep things organized:
 
 
 Todolist:
-- Kabanize aanmaken -> Timo
-- toevoegen github accounts -> Marco
+- Per epic team de interface definieren.
 
 Handy links:
 - [HAB - List of 'Must see web sites'] (http://balloonnews.wordpress.com/2013/09/15/4-web-sites-you-must-see-before-launching-your-first-weather-balloon/)
