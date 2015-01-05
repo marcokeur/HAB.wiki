@@ -9,14 +9,14 @@ Because the temperature will be -52 degrees celcius the temperature sensor shoul
 A temperature sensors found and within these limits where not available on breakouts boards.
 
 List of temparature sensors that could be used
-1.  https://www.sparkfun.com/products/245  
+
+**One Wire Digital Temperature Sensor - DS18B2**0
+* https://www.sparkfun.com/products/245
 *  Not available on breakout board !
 *  Measures temperatures from –55°C to +125°C (–67°F to +257°F)
 *  ±0.5°C accuracy from –10°C to +85°C, for accurate readings a test would be advised for temparures below –10°C )
------------
 
-Alternative:
-STLM20 Ultra-low current 2.4 V precision analog temperature sensor
+**STLM20 Ultra-low current 2.4 V precision analog temperature sensor**
 http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/CD00119601.pdf 
 *  Not available on breakout board !
 *  ±1.5 °C maximum temperature accuracy
