@@ -5,6 +5,7 @@ We could use the schemetics to rebuild this board ourselves.
 Further Research required.
 
 # Temperature sensor
+https://www.sparkfun.com/products/11050
 Because the temperature will be -52 degrees celcius the temperature sensor should support this.
 A temperature sensors found and within these limits where not available on breakouts boards.
 
