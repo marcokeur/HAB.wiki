@@ -11,13 +11,13 @@ Camera-team:
 
 
 Voor de broker is er gekozen ZeroMQ. Voor deze broker zijn 'topics' nodig. Voor het bepalen van de 'topics' is er bepaald dat we kijken naar de verschillende berichten die verstuurd gaat worden.
--(string)         new picture --> path
--(string)         Gps
--(f2.1)(celcius)  temperature inside
--(f2.1)(celcius)  temperature outside
--(int)(mbar)      air pressure
--(f2.1)(%)        humidity
--(int)(meters)    altitude
+- (string)         new picture --> path
+- (string)         Gps
+- (f2.1)(celcius)  temperature inside
+- (f2.1)(celcius)  temperature outside
+- (int)(mbar)      air pressure
+- (f2.1)(%)        humidity
+- (int)(meters)    altitude
 
 Gekozen topics:
 /camera/picture/location
