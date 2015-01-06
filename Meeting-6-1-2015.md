@@ -23,4 +23,9 @@ Gekozen topics:
 /camera/picture/location
 /sensor/gps/location
 /sensor/temperature/inside
-/sensor/
+/sensor/temperature/outside
+/sensor/airpressure
+/sensor/humidity
+/sensor/gps/altitude
+/communication/rf
+/communication/
