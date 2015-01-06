@@ -28,4 +28,4 @@ Gekozen topics:
 /sensor/humidity
 /sensor/gps/altitude
 /communication/rf
-/communication/
+/communication/gsm
