@@ -28,6 +28,6 @@ Voor de broker is er gekozen ZeroMQ. Voor deze broker zijn 'topics' nodig. Voor 
 - /communication/gsm
 
 ### Actiepunt:
--bekijken op de kaart waar de ballon heen zou vliegen. ook voor PR mogelijkheden voor de site.
--beaglebone online hangen zodat deze voor de verschillende teams beschikbaar is. Ook het opzetten van de zeroMQ.
+- bekijken op de kaart waar de ballon heen zou vliegen. ook voor PR mogelijkheden voor de site.
+- beaglebone online hangen zodat deze voor de verschillende teams beschikbaar is. Ook het opzetten van de zeroMQ.
 - Tom B: email maken voor informatie over helium: http://www.ballonnen.nl/helium-apparatuur.htm
