@@ -29,3 +29,8 @@ Gekozen topics:
 /sensor/gps/altitude
 /communication/rf
 /communication/gsm
+
+
+actiepunt:
+-bekijken op de kaart waar de ballon heen zou vliegen. ook voor PR mogelijkheden voor de site.
+-beaglebone online hangen zodat deze voor de verschillende teams beschikbaar is. Ook het opzetten van de zeroMQ.
