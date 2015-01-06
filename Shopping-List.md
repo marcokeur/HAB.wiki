@@ -14,6 +14,7 @@ Uitzoeken:
 Innovatiebudget 1 (Marco):
 - Marco: http://www.stratoflights.com/en/shop/profiset/
 - Marco: Helium + helium regulator.
+- Marco: Helium: http://www.ballonnen.nl/helium-apparatuur.htm
 
 Innovatiebudget 2 (Emiel): 
 - Beagle Bone Cape (http://ciudadoscura.com/beaglebonecape/)
