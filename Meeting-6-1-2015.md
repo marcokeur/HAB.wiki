@@ -16,7 +16,7 @@ Voor de broker is er gekozen ZeroMQ. Voor deze broker zijn 'topics' nodig. Voor 
 - (f2.1)(%)        humidity
 - (int)(meters)    altitude
 
-# Gekozen topics:
+### Gekozen topics:
 - /camera/picture/location
 - /sensor/gps/location
 - /sensor/temperature/inside
@@ -27,7 +27,7 @@ Voor de broker is er gekozen ZeroMQ. Voor deze broker zijn 'topics' nodig. Voor 
 - /communication/rf
 - /communication/gsm
 
-# Actiepunt:
+### Actiepunt:
 -bekijken op de kaart waar de ballon heen zou vliegen. ook voor PR mogelijkheden voor de site.
 -beaglebone online hangen zodat deze voor de verschillende teams beschikbaar is. Ook het opzetten van de zeroMQ.
 - Tom B: email maken voor informatie over helium: http://www.ballonnen.nl/helium-apparatuur.htm
