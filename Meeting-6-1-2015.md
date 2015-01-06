@@ -19,18 +19,17 @@ Voor de broker is er gekozen ZeroMQ. Voor deze broker zijn 'topics' nodig. Voor 
 - (f2.1)(%)        humidity
 - (int)(meters)    altitude
 
-Gekozen topics:
-/camera/picture/location
-/sensor/gps/location
-/sensor/temperature/inside
-/sensor/temperature/outside
-/sensor/airpressure
-/sensor/humidity
-/sensor/gps/altitude
-/communication/rf
-/communication/gsm
+# Gekozen topics:
+- /camera/picture/location
+- /sensor/gps/location
+- /sensor/temperature/inside
+- /sensor/temperature/outside
+- /sensor/airpressure
+- /sensor/humidity
+- /sensor/gps/altitude
+- /communication/rf
+- /communication/gsm
 
-
-actiepunt:
+# actiepunt:
 -bekijken op de kaart waar de ballon heen zou vliegen. ook voor PR mogelijkheden voor de site.
 -beaglebone online hangen zodat deze voor de verschillende teams beschikbaar is. Ook het opzetten van de zeroMQ.
