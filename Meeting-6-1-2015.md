@@ -1,0 +1,11 @@
+Actiepunt:
+Tom B: email maken voor informatie over helium: http://www.ballonnen.nl/helium-apparatuur.htm
+
+Er is gekeken naar de MQTT framework maar een interface is nog niet gedefinieerd.
+
+Camera-team:
+- kijken of een script voor herkenning van goede/slechte foto's gebruikt kan worden binnen het camerateam.
+(link heeft Marco)
+- kijken naar manieren van versturen van en jpeg: http://www.timzaman.com/?p=1872
+432x240 is het formaat foto wat momenteel van de gopro webstream komt. Dit is het formaat wat verstuurd gaat worden.
+
