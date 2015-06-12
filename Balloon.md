@@ -10,3 +10,5 @@ This information can be used to calculate a trajectory of the balloon (useful to
 We decided to separate our logic in modules to prevent one module taking down all functionality. This will make the whole balloon more robust.
 
 To realize this we decided to use [zeromq](zeromq.org). We created a broker application which can be found in our repository under balloon/zeromq/src/main/python/message_broker.py. There are also several examples in python that show how to setup publishers and subscribers or combined applications (balloon/zeromq/src/test/python/).
+
+![Architecture with zeromq](http://i.stack.imgur.com/QsuVN.png)
