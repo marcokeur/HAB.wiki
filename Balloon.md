@@ -14,3 +14,7 @@ To realize this we decided to use [zeromq](zeromq.org). We created a broker appl
 ![Architecture with zeromq](http://i.stack.imgur.com/QsuVN.png)
 
 When just subscribing to topics, see subscriber.py. When just publishing data independently, see publisher.py. When doing both (e.g. imageprocessing will subscribe to the camera to acquire the location of images and will publish messages that indicate which images are suitable for sending to the ground), see pubsubber.py
+
+Currently our broker listens to publishers at port 5560 and to subscribers at port 5559. This means that a sensor that produces data only will follow the publisher example and connect to port 5560. The module that will listen for these sensor values and send them to the ground will connect to port 5559.
+
+Messages are published on a given topic, allowing each module to subscribe to the exact topics it is interested in. This is demonstrated as well in the examples. The publisher example publishes on the topics A, B and C. The subscriber example listens to A and C. The pubsubber example produces on D and listens to B and D.
