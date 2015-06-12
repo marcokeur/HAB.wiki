@@ -12,3 +12,5 @@ We decided to separate our logic in modules to prevent one module taking down al
 To realize this we decided to use [zeromq](zeromq.org). We created a broker application which can be found in our repository under balloon/zeromq/src/main/python/message_broker.py. There are also several examples in python that show how to setup publishers and subscribers or combined applications (balloon/zeromq/src/test/python/).
 
 ![Architecture with zeromq](http://i.stack.imgur.com/QsuVN.png)
+
+When just subscribing to topics, see subscriber.py. When just publishing data independently, see publisher.py. When doing both (e.g. imageprocessing will subscribe to the camera to acquire the location of images and will publish messages that indicate which images are suitable for sending to the ground), see pubsubber.py
